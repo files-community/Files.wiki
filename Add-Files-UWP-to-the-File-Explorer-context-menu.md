@@ -3,10 +3,7 @@ In order to add an option to launch Files UWP to the File Explorer right-click c
 To get started, create a blank file called `filesuwphere.inf`. Next copy and paste the code below into the file. Once you did that, save the file and then from Files Explorer, right-click on `filesuwphere.inf` and click install.
 
 ```
-; "Files UWP" PowerToy
-
-[version]
-signature="$CHICAGO$"
+; "Files UWP" FilesUWP
 
 [FilesUWPHereInstall]
 CopyFiles = FilesUWP.Files.Inf
@@ -46,8 +43,8 @@ HKCR,Drive\Shell\FilesUWPHere,Icon,,"%FilesUWPHereIcon%"
 HKCR,Drive\Shell\FilesUWPHere\command,,0x00020000, "%%LOCALAPPDATA%%\Microsoft\WindowsApps\files.exe -Directory" ""%1\""
 
 [Strings]
-FilesUWPHereName="Files UWP Here PowerToy"
-FilesUWPHereAccel="Open Files UWP Here"
+FilesUWPHereName="Files UWP"
+FilesUWPHereAccel="Open Files UWP"
 UDHERE="Software\Microsoft\Windows\CurrentVersion\Uninstall\FilesUWPHere"
 FilesUWPHereIcon=""%%LOCALAPPDATA%%\Microsoft\WindowsApps\files.exe",0"
 ```
