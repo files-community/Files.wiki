@@ -1,1 +1,1 @@
-Files UWP is an enthusiast take on what Windows File Explorer explorer should be.
+Files is an enthusiast take on what a file explorer should be.
