@@ -1,4 +1,4 @@
-Files UWP lets you choose the date format you like.
+Files lets you choose the date format you like.
 
 **Application**
 
