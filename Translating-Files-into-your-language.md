@@ -19,7 +19,7 @@
 
 ### Open from File Explorer
 - Navigate to the project folder
-- The XLF File should be located at \files-uwp\Files\MultilingualResources\
+- The XLF File should be located at \files\Files\MultilingualResources\
 - Open the file with the "Multilingual App Toolkit Editor"
 
 ### Working with the file
