@@ -1,4 +1,4 @@
-You can configure Files to launch using the Win + E shortcut by using this a [AutoHotKey](https://www.autohotkey.com/)script:
+You can configure Files to launch using the Win + E shortcut by using this a [AutoHotKey](https://www.autohotkey.com/) script:
 ```ahk
 FilesTitle := "Files ahk_class ApplicationFrameWindow ahk_exe ApplicationFrameHost.exe"
 FilesLocation := USERPROFILE . "\AppData\Local\Microsoft\WindowsApps\files.exe"
