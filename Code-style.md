@@ -21,4 +21,4 @@ DO vertically align curly brackets.
 
 DO NOT use `Enum` or `Flag(s)` suffix for Enum names.
 
-DO use prefix `Is`, `Has`, `Have`, `Any` or similar keywords for Boolean names.
+DO use prefix `Is`, `Has`, `Have`, `Any`, `Can` or similar keywords for Boolean names.
