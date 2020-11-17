@@ -7,6 +7,10 @@ DO use `camelCase`:
 - local variables
 - private fields
 
+DO NOT use Hungarian notation.
+
+DO NOT use underscores, hyphens, or any other nonalphanumeric characters.
+
 DO NOT use Caps for any names.
 
 DO use predefined type names like `int`, `string` etc. instead of `Int32`, `String`.
