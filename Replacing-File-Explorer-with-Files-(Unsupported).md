@@ -7,3 +7,6 @@
 3. Navigate to `HKEY_LOCAL_MACHINE\SOFTWARE\Classes\Folder\shell\open\command`
 4. Set the default keys value to `%LOCALAPPDATA%\Microsoft\WindowsApps\files.exe -Directory %1` 
 5. Delete the DelegateExecute key
+
+**Known side effects**
+- Trying to open Control Panel will launch Files instead.
