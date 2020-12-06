@@ -1,6 +1,7 @@
 [1.](#1) DO use `PascalCase`:
 - class names
 - method names
+- const names
 
 [2.](#2) DO use `camelCase`:
 - method arguments
