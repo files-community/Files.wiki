@@ -1,3 +1,3 @@
 Welcome to the Files wiki!
 
-Pick an article from the navigation panel on the right ⇒⇒⇒⇒⇒⇒⇒⇒⇒⇒⇒⇒⇒⇒⇒⇒⇒⇒⇒⇒
+Pick a topic from the navigation panel.
