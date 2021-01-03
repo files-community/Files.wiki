@@ -35,6 +35,7 @@
 
 - "Need Review" is when the text from en-US source is changed.
 - "New" state is when the translation has not been translated yet.
+- "Translated" is when the string has been translated. 
 - "Source" shows the original text of the string. 
 
 ### Saving your changes
