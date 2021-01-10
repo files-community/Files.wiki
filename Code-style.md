@@ -24,5 +24,5 @@
 
 [10.](#10) DO use prefix `Is`, `Has`, `Have`, `Any`, `Can` or similar keywords for Boolean names.
 
-[11.](#11) DO use curly brackets for single line `for` and `foreach` statements.
+[11.](#11) DO use curly brackets for single line `if`, `for` and `foreach` statements.
 
