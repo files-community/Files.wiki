@@ -1,1 +1,0 @@
-This page has been moved to [our new documentation website](https://files-community.github.io/docs/#/articles/terminal-profiles).
