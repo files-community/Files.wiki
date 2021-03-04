@@ -1,1 +1,0 @@
-_This page has been moved to a new [website](https://files-community.github.io/docs/#/articles/date-formats)._
